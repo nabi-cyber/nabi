@@ -2183,7 +2183,6 @@
   </div>
 
   <script>
-    // ▼ 1단계에서 배포한 구글 Apps Script 웹 앱 URL을 여기에 붙여넣으세요
     const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyzI8np7G53NWOtg6OCqT6OPYKzzSAXsh5EPD-rLEHCaXHHjCYC9LuiqkEEcpmALpVxKA/exec';
 
     const NAVER_MAP_CLIENT_ID = '3y5nxk7zpe';
@@ -2473,7 +2472,7 @@
       btn.textContent = '접수 중입니다...';
 
       try {
-        const response = await fetch(, {
+        const response = await fetch(APPS_SCRIPT_URL, {
           method: 'POST',
           headers: { 'Content-Type': 'text/plain;charset=utf-8' },
           body: JSON.stringify(payload)
